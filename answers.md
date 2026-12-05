@@ -41,4 +41,4 @@
 
 ## การใช้ AI
 
-ใช้ ChatGPT Codex ช่วยอ่าน acceptance criteria และสไลด์ ตรวจความสอดคล้องของโค้ด เขียนโค้ดตั้งต้น รัน unit/widget tests และช่วยร่างคำอธิบาย ผมตรวจผลทดสอบ
+ใช้ ChatGPT Codex ช่วยอ่าน acceptance criteria และสไลด์ ตรวจความสอดคล้องของโค้ด เขียนโค้ดตั้งต้น รัน unit/widget tests และช่วยร่างคำอธิบาย 
